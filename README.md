@@ -1,0 +1,2 @@
+# task_test_fullstack_analyz
+Прохождение тестового задания
